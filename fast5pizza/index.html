@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fast 5 Pizza — Hot Pizza in Fontana, CA | Order Pickup or Delivery</title>
+<meta name="description" content="Fast 5 Pizza, 16385 Merrill Ave, Fontana, CA. Large pizzas, wings, breadsticks and family meals. Call (909) 355-0005.">
+<meta name="theme-color" content="#09090B">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="mark" aria-label="Fast 5 Pizza home"><span class="r">FAST 5</span> <span class="y">PIZZA</span></a>
+  <nav class="links" id="links">
+    <a href="#menu">Menu</a><a href="#bundles">Family Meals</a><a href="#visit">Visit</a><a href="../">Studio</a>
+  </nav>
+  <div class="nav-r">
+    <button class="bag-btn" data-open-bag aria-label="Open order bag">Bag <span class="count" id="bagCount">0</span></button>
+    <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <img class="hero-img" src="../assets/f5-hero-pizza.jpg" alt="Pepperoni pizza with a slice being lifted, stretching melted cheese" fetchpriority="high">
+    <div class="hero-shade"></div>
+    <div class="hero-in">
+      <p class="mono kick rv"><span class="dot"></span>Fontana, California</p>
+      <h1 class="rv"><span class="r">FAST 5</span><span class="y">PIZZA</span></h1>
+      <div class="hero-row rv">
+        <p class="sub">Big, honest <em>fourteen-inch</em> pies, wings and breadsticks — made fast for the whole family.</p>
+        <div class="ctas">
+          <a href="#menu" class="btn red">Start an order</a>
+          <a href="tel:+19093550005" class="btn ghost">(909) 355-0005</a>
+        </div>
+      </div>
+      <div class="hero-meta mono rv">
+        <span>4.1&#9733; — 454 Google reviews</span><span>Pickup &amp; delivery</span><span>16385 Merrill Ave</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-label="Fast 5 Pizza highlights">
+    <div class="track">
+      <span>Pepperoni</span><i>&#10022;</i><span>Meat Lover&rsquo;s</span><i>&#10022;</i><span>Buffalo Wings</span><i>&#10022;</i><span>Breadsticks</span><i>&#10022;</i><span>Fiesta</span><i>&#10022;</i><span>Family Meals</span><i>&#10022;</i>
+      <span aria-hidden="true">Pepperoni</span><i>&#10022;</i><span aria-hidden="true">Meat Lover&rsquo;s</span><i>&#10022;</i><span aria-hidden="true">Buffalo Wings</span><i>&#10022;</i><span aria-hidden="true">Breadsticks</span><i>&#10022;</i><span aria-hidden="true">Fiesta</span><i>&#10022;</i><span aria-hidden="true">Family Meals</span><i>&#10022;</i>
+    </div>
+  </div>
+
+  <section class="bone statement">
+    <p class="mono label rv">(01) — The promise</p>
+    <h2 class="rv">No fuss. No wait.<br><em>Just</em> a hot pizza<br>on your table.</h2>
+    <div class="stats rv">
+      <div><b>14&Prime;</b><span class="mono">Every large pie</span></div>
+      <div><b>4.1&#9733;</b><span class="mono">454 Google reviews</span></div>
+      <div><b>7</b><span class="mono">Days a week</span></div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="sec-head">
+      <p class="mono label rv">(02) — Menu</p>
+      <h2 class="rv">The <em>menu</em></h2>
+      <p class="note mono rv">Prices shown are &ldquo;from&rdquo; references listed on Grubhub (Fontana). In-store prices may be lower.</p>
+    </div>
+    <div class="tabs rv" role="tablist" id="tabs">
+      <button class="on" data-cat="all" role="tab">All</button>
+      <button data-cat="pizza" role="tab">Pizzas</button>
+      <button data-cat="family" role="tab">Family Meals</button>
+      <button data-cat="sides" role="tab">Wings &amp; Sides</button>
+    </div>
+    <ol class="rows" id="rows"></ol>
+  </section>
+
+  <section class="bone bundles" id="bundles">
+    <div class="b-img rv"><img src="../assets/f5-wings-sides.jpg" alt="Glazed buffalo wings and parmesan breadsticks with marinara and ranch" loading="lazy"></div>
+    <div class="b-copy">
+      <p class="mono label rv">(03) — Feed the crew</p>
+      <h2 class="rv">Party <em>Bundle</em></h2>
+      <p class="rv lead">One large pepperoni, 8 buffalo wings with ranch, 8 breadsticks with marinara and a 2-liter drink. Game night, solved.</p>
+      <div class="bundle-list rv">
+        <div class="bl"><span>Family Meal #1 — Wings</span><span class="mono">from $28.19</span><button class="add" data-add="fm1">+ Add</button></div>
+        <div class="bl"><span>Family Meal #2 — Breadsticks</span><span class="mono">ask in store</span><button class="add" data-add="fm2">+ Add</button></div>
+        <div class="bl hl"><span>Party Bundle — Wings + Breadsticks</span><span class="mono">from $32.39</span><button class="add" data-add="fm3">+ Add</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="sec-head">
+      <p class="mono label rv">(04) — Visit</p>
+      <h2 class="rv">Merrill <em>Ave,</em><br>Fontana.</h2>
+    </div>
+    <div class="visit-grid">
+      <div class="rv">
+        <span class="badge" id="openBadge"><i></i><b>Checking hours…</b></span>
+        <p class="addr">16385 Merrill Ave<br>Fontana, CA 92335</p>
+        <div class="ctas">
+          <a class="btn red" href="https://www.google.com/maps/search/?api=1&amp;query=Fast+5+Pizza+16385+Merrill+Ave+Fontana+CA+92335" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn ghost" href="tel:+19093550005">Call (909) 355-0005</a>
+        </div>
+      </div>
+      <ul class="hours rv" id="hours">
+        <li data-d="1"><span>Monday</span><span class="mono">11 AM – 9 PM</span></li>
+        <li data-d="2"><span>Tuesday</span><span class="mono">11 AM – 9 PM</span></li>
+        <li data-d="3"><span>Wednesday</span><span class="mono">11 AM – 9 PM</span></li>
+        <li data-d="4"><span>Thursday</span><span class="mono">11 AM – 9 PM</span></li>
+        <li data-d="5"><span>Friday</span><span class="mono">10 AM – 10 PM</span></li>
+        <li data-d="6"><span>Saturday</span><span class="mono">10 AM – 10 PM</span></li>
+        <li data-d="0"><span>Sunday</span><span class="mono">10 AM – 10 PM</span></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <a href="#top" class="mark big"><span class="r">FAST 5</span><span class="y">PIZZA</span></a>
+  <div class="foot-row mono"><span>16385 Merrill Ave, Fontana, CA 92335</span><span>(909) 355-0005</span><span>Website concept by Pochofe Studio — not the official site</span></div>
+</footer>
+
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Order bag" aria-hidden="true">
+  <div class="d-head"><h3>Your <em>bag</em></h3><button class="x" id="closeBag" aria-label="Close bag">&times;</button></div>
+  <div class="mode" role="group" aria-label="Order type">
+    <button class="on" data-mode="Pickup">Pickup</button><button data-mode="Delivery">Delivery</button>
+  </div>
+  <ul class="d-items" id="items"></ul>
+  <div class="d-foot">
+    <div class="sum"><span>Subtotal</span><b id="subtotal">$0.00</b></div>
+    <p class="mono tiny" id="sumNote">Reference prices. Tax and any fees calculated at checkout.</p>
+    <button class="btn red full" id="preview">Preview order</button>
+  </div>
+  <div class="summary" id="summary" hidden>
+    <p class="mono label">Order preview</p>
+    <h4 id="sumTitle">Pickup at Merrill Ave</h4>
+    <ul id="sumList"></ul>
+    <p class="tiny">This is a design prototype — no order is placed and no payment is taken. To order now, call <a href="tel:+19093550005">(909) 355-0005</a>.</p>
+    <button class="btn ghost full" id="backBag">Back to bag</button>
+  </div>
+</aside>
+<div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+<script src="./app.js"><\/script>
+</body>
+</html>

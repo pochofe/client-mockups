@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Empire Auto Glass — Windshield Replacement, Chip Repair &amp; ADAS | Redlands, CA</title>
+<meta name="description" content="Empire Auto Glass, 721 Nevada St, Unit 206B, Redlands, CA. Windshield replacement, rock chip repair, ADAS recalibration and mobile service across the Inland Empire. Call (909) 676-0558.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <a class="mark" href="#top"><span class="sq"></span>Empire <b>Auto Glass</b></a>
+  <nav class="links"><a href="#services">Services</a><a href="#estimate">Estimate</a><a href="#process">Process</a><a href="#visit">Contact</a><a href="../">Studio</a></nav>
+  <a class="btn blue sm" href="#estimate">Get an estimate</a>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="mono kick rv"><span class="live"></span>Mobile service across the Inland Empire</p>
+      <h1 class="rv">Clear glass.<br><em>Calibrated</em> safety.</h1>
+      <p class="sub rv">Windshield replacement, rock-chip repair and ADAS recalibration &mdash; done right, at our Redlands studio or at your home or office.</p>
+      <div class="ctas rv"><a class="btn blue" href="#estimate">Build my estimate</a><a class="btn line" href="tel:+19096760558">(909) 676-0558</a></div>
+      <ul class="trust rv">
+        <li><b>Since 2017</b><span class="mono">Family-owned</span></li>
+        <li><b>Mobile</b><span class="mono">Home or office</span></li>
+        <li><b>ADAS</b><span class="mono">Recalibrated to spec</span></li>
+      </ul>
+    </div>
+    <figure class="hero-fig rv">
+      <img src="../assets/empire-auto-glass-hero.jpg" alt="Silver SUV with a crystal-clear new windshield in a bright, modern service bay" fetchpriority="high">
+      <figcaption class="mono"><span>Fig. 01</span><span>OEM-quality glass &middot; Redlands studio</span></figcaption>
+    </figure>
+  </section>
+
+  <section class="services" id="services">
+    <div class="sec-head"><p class="mono label rv">01 / Services</p><h2 class="rv">Precision work, <em>every pane.</em></h2></div>
+    <div class="grid">
+      <article class="card rv"><span class="mono">A</span><h3>Windshield Replacement</h3><p>OEM-quality windshields for daily drivers, luxury, exotic and fleet vehicles.</p></article>
+      <article class="card rv"><span class="mono">B</span><h3>Rock-Chip Repair</h3><p>Stop a chip before it becomes a crack &mdash; fast, clean and often same day.</p></article>
+      <article class="card rv"><span class="mono">C</span><h3>ADAS Recalibration</h3><p>Lane-keep, emergency braking and camera systems recalibrated after glass replacement.</p></article>
+      <article class="card rv"><span class="mono">D</span><h3>Side &amp; Rear Glass</h3><p>Door glass, quarter glass and back glass replaced and sealed properly.</p></article>
+      <article class="card rv"><span class="mono">E</span><h3>Mobile Service</h3><p>We bring the shop to your driveway or office across the Inland Empire.</p></article>
+      <article class="card rv"><span class="mono">F</span><h3>Tint, PPF &amp; More</h3><p>3M &amp; XPEL tint, Inozetek PPF, wraps and ceramic coating under one roof.</p></article>
+    </div>
+  </section>
+
+  <section class="estimate" id="estimate">
+    <div class="sec-head"><p class="mono label rv">02 / Estimator</p><h2 class="rv">Know before <em>you book.</em></h2><p class="intro rv">Four quick choices. A clear sample range. No surprises.</p></div>
+    <div class="est-grid rv">
+      <div class="steps">
+        <fieldset><legend class="mono"><b>1</b> Vehicle</legend><div class="opts" data-g="veh"><button class="on" data-v="sedan">Sedan / Coupe</button><button data-v="suv">SUV / Crossover</button><button data-v="truck">Truck / Van</button><button data-v="lux">Luxury / Exotic</button></div></fieldset>
+        <fieldset><legend class="mono"><b>2</b> Glass position</legend><div class="opts" data-g="pos"><button class="on" data-v="wind">Windshield</button><button data-v="side">Side window</button><button data-v="rear">Rear glass</button></div></fieldset>
+        <fieldset><legend class="mono"><b>3</b> Service</legend><div class="opts" data-g="svc"><button data-v="chip">Chip repair</button><button class="on" data-v="replace">Full replacement</button></div></fieldset>
+        <fieldset><legend class="mono"><b>4</b> Payment &amp; location</legend>
+          <div class="opts" data-g="pay"><button class="on" data-v="cash">Cash / card</button><button data-v="ins">Insurance claim</button></div>
+          <label class="toggle"><input type="checkbox" id="mobile" checked><span class="sw"></span>Mobile service at my location</label>
+          <label class="toggle"><input type="checkbox" id="adas" checked><span class="sw"></span>My vehicle has a windshield camera (ADAS)</label>
+        </fieldset>
+      </div>
+      <aside class="ticket" aria-live="polite">
+        <p class="mono t-label">Sample estimate</p>
+        <p class="price" id="price">$0</p>
+        <ul class="lines" id="lines"></ul>
+        <p class="note" id="note"></p>
+        <a class="btn blue full" href="tel:+19096760558">Call to book &middot; (909) 676-0558</a>
+        <p class="fine">Sample / estimated pricing for illustration only &mdash; not a quote from Empire Auto Glass. Final price depends on your exact vehicle and glass.</p>
+      </aside>
+    </div>
+  </section>
+
+  <section class="process" id="process">
+    <div class="sec-head"><p class="mono label rv">03 / Process</p><h2 class="rv">Four steps. <em>Zero guesswork.</em></h2></div>
+    <ol class="steps-row">
+      <li class="rv"><span class="mono">01</span><h3>Inspect</h3><p>We confirm your glass, sensors and options.</p></li>
+      <li class="rv"><span class="mono">02</span><h3>Replace or repair</h3><p>Clean removal, proper adhesive, precise fit.</p></li>
+      <li class="rv"><span class="mono">03</span><h3>Recalibrate</h3><p>ADAS cameras returned to spec when required.</p></li>
+      <li class="rv"><span class="mono">04</span><h3>Drive away</h3><p>Final check, clean glass, ready to go.</p></li>
+    </ol>
+  </section>
+
+  <section class="reviews">
+    <div class="sec-head"><p class="mono label rv">04 / Customers</p><h2 class="rv">What drivers <em>say.</em></h2></div>
+    <div class="quotes">
+      <blockquote class="rv"><p>&ldquo;Great experience &mdash; Angel came out to my house to repair the windshield. Everything looks great. Highly recommend.&rdquo;</p><cite class="mono">Laine F. &middot; Yelp</cite></blockquote>
+      <blockquote class="rv"><p>&ldquo;Amazing quality work, same day service, very great customer service and fast work.&rdquo;</p><cite class="mono">Kevin A. &middot; Google</cite></blockquote>
+      <blockquote class="rv"><p>&ldquo;Fast, friendly, and affordable service! Empire Auto Glass is the only place I&rsquo;ll trust with my car&rsquo;s windshield.&rdquo;</p><cite class="mono">Pablo G. &middot; Google</cite></blockquote>
+    </div>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="sec-head"><p class="mono label rv">05 / Contact</p><h2 class="rv">Redlands studio. <em>Inland Empire reach.</em></h2></div>
+    <div class="visit-grid rv">
+      <div><p class="addr">721 Nevada St, Unit 206B<br>Redlands, CA 92373</p>
+        <div class="ctas"><a class="btn blue" href="https://www.google.com/maps/search/?api=1&amp;query=721+Nevada+St+Unit+206B+Redlands+CA+92373" target="_blank" rel="noopener">Get directions</a><a class="btn line" href="tel:+19096760558">Call (909) 676-0558</a></div></div>
+      <dl class="facts">
+        <div><dt class="mono">Web</dt><dd>empire-auto-glass.com</dd></div>
+        <div><dt class="mono">Service</dt><dd>Studio installs + mobile service across the Inland Empire</dd></div>
+        <div><dt class="mono">Hours</dt><dd>Listed as open 24 hours on Yahoo Local &amp; MapQuest &mdash; call to book a time.</dd></div>
+        <div><dt class="mono">Financing</dt><dd>Available through Snap Finance</dd></div>
+      </dl>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="big">Empire <em>Auto Glass</em></p>
+  <div class="foot-row mono"><span>721 Nevada St, Unit 206B, Redlands, CA 92373</span><span>(909) 676-0558</span><span>Website concept by Pochofe Studio &mdash; not the official site</span></div>
+</footer>
+<script src="./app.js"><\/script>
+</body>
+</html>
