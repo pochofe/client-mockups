@@ -59,3 +59,19 @@
   .price{gap:16px}
 }
 @media (max-width:760px){.proj .tag.hide-s,.proj .sector.hide-s{display:none}}
+.promo{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px 10px;margin-bottom:clamp(22px,3vw,36px);padding:9px 16px 9px 13px;border:1px solid var(--ink);border-radius:999px;font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.08em;text-transform:uppercase;line-height:1.4;max-width:100%}
+.promo-dot{width:7px;height:7px;border-radius:50%;background:var(--ink);flex:none}
+.promo-sep{color:var(--mute)}
+.logo span{color:var(--mute);margin:0}
+.fb-alt{margin-top:18px;color:var(--mute);text-transform:none;letter-spacing:.04em}
+.fb-alt a{text-transform:none}
+.fb-alt.light-alt{color:#a5a29b;margin-top:20px}
+.fb-alt.light-alt a{color:#cfccc5}
+.btn.ghost{background:transparent;color:var(--bg);border-color:rgba(238,235,228,.45)}
+@media (max-width:420px){.promo{font-size:10px;letter-spacing:.06em;padding:8px 13px 8px 11px}}
+@media (max-width:520px){
+  .promo{display:flex;width:100%;border:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink);border-radius:0;padding:12px 0;gap:6px 10px}
+  .promo-sep{display:none}
+  .promo::after{content:"";flex-basis:100%;height:0;order:1}
+  .promo .promo-a{order:0}.promo .promo-b{order:2;flex-basis:calc(100% - 17px);margin-left:17px}
+}
