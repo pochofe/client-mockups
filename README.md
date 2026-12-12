@@ -1,11 +1,16 @@
 # Client Mockups — Pochofe Studio
 
-Static, zero-build concept sites (HTML5 + CSS3 + vanilla JS). Deployed with GitHub Pages from main / root.
+Static, zero-build concept sites (HTML5 + CSS3 + vanilla JS). Deployed with GitHub Pages from `main` / root.
 
-- index.html: studio showcase
-- fast5pizza/: Fast 5 Pizza, Fontana CA (Kinetic Bold)
-- empire-window-tint/: Empire Window Tint, Riverside CA (Obsidian Luxury)
+## Live Links
 
-Concept / spec work. Not affiliated with or endorsed by the businesses shown. Menu prices are platform references; tint pricing is sample only.
+- **[Studio Portfolio Index](https://pochofe.github.io/client-mockups/)** — `index.html`
+- **[Fast 5 Pizza (Fontana, CA)](https://pochofe.github.io/client-mockups/fast5pizza/)** — `fast5pizza/` (Style 3 · Kinetic Bold)
+- **[Empire Window Tint (Riverside, CA)](https://pochofe.github.io/client-mockups/empire-window-tint/)** — `empire-window-tint/` (Style 1 · Obsidian Luxury)
+- **[El Ojo De Agua Taqueria (Rialto, CA)](https://pochofe.github.io/client-mockups/el-ojo-de-agua/)** — `el-ojo-de-agua/` (Style 3 · Kinetic Bold)
+- **[Jalisco Auto Repair (Rialto, CA)](https://pochofe.github.io/client-mockups/jalisco-auto-repair/)** — `jalisco-auto-repair/` (Style 4 · Precision Trust)
+- **[$199 + $59/mo Launch Offer Sheet](https://pochofe.github.io/client-mockups/offer/)** — `offer/`
 
-- offer/: $199 setup + $59/month launch offer sheet
+---
+
+Concept / spec work. Not affiliated with or endorsed by the businesses shown. Menu prices are platform references where published; service estimates are sample only.
