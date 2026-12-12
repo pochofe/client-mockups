@@ -54,3 +54,9 @@ em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter
   .cols{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}*{scroll-behavior:auto}}
+.top-nav{display:flex;align-items:center;gap:clamp(16px,2.4vw,32px)}
+.offer-link{white-space:nowrap}
+.foot-row a{color:var(--bg)}
+@media (max-width:420px){.top .logo{font-size:16px}.top-nav{gap:14px}.top-nav .mono,.top .top-nav{font-size:10px}}
+
+@media (max-width:560px){.top-nav > a[href="#work"]{display:none}}
