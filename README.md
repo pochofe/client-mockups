@@ -9,6 +9,7 @@ Static, zero-build concept sites (HTML5 + CSS3 + vanilla JS). Deployed with GitH
 - **[Empire Window Tint (Riverside, CA)](https://pochofe.github.io/client-mockups/empire-window-tint/)** — `empire-window-tint/` (Style 1 · Obsidian Luxury)
 - **[El Ojo De Agua Taqueria (Rialto, CA)](https://pochofe.github.io/client-mockups/el-ojo-de-agua/)** — `el-ojo-de-agua/` (Style 3 · Kinetic Bold)
 - **[Jalisco Auto Repair (Rialto, CA)](https://pochofe.github.io/client-mockups/jalisco-auto-repair/)** — `jalisco-auto-repair/` (Style 4 · Precision Trust)
+- **[Rialto Auto & Muffler (Rialto, CA)](https://pochofe.github.io/client-mockups/rialto-auto-muffler/)** — `rialto-auto-muffler/` (Style 3 · Kinetic Bold)
 - **[$199 + $59/mo Launch Offer Sheet](https://pochofe.github.io/client-mockups/offer/)** — `offer/`
 
 ---
