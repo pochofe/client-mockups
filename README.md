@@ -11,6 +11,7 @@ Static, zero-build concept sites (HTML5 + CSS3 + vanilla JS). Deployed with GitH
 - **[Jalisco Auto Repair (Rialto, CA)](https://pochofe.github.io/client-mockups/jalisco-auto-repair/)** — `jalisco-auto-repair/` (Style 4 · Precision Trust)
 - **[Rialto Auto & Muffler (Rialto, CA)](https://pochofe.github.io/client-mockups/rialto-auto-muffler/)** — `rialto-auto-muffler/` (Style 3 · Kinetic Bold)
 - **[Donis Car's Detailing (Inland Empire, CA)](https://pochofe.github.io/client-mockups/donis-detailing/)** — `donis-detailing/` (Booking & quote web app · installable PWA, refined black & electric blue)
+- **[Lavandería La Prueba — Managua](https://pochofe.github.io/client-mockups/lavanderia-managua/)** — `lavanderia-managua/` (Operations app · installable PWA, Spanish, córdobas, linen & deep teal)
 - **[$199 + $59/mo Launch Offer Sheet](https://pochofe.github.io/client-mockups/offer/)** — `offer/`
 
 ---
