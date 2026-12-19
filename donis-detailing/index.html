@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Donis Car's Detailing — Mobile Detailing in the Inland Empire · Booking App Concept</title>
+<meta name="description" content="Sample booking app concept for Donis Car's Detailing, mobile car detailing in the Inland Empire, CA. We come to you. Request a quote by text at (909) 201-4253.">
+<meta name="theme-color" content="#0A0B0D">
+<meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" sizes="32x32" href="./icons/favicon-32.png">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Donis">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<aside class="stage" aria-hidden="true">
+  <div class="stage-brand"><span class="wm">Donis Car's</span><span class="wm-sub">Detailing</span></div>
+  <p class="stage-line">Mobile car detailing<br>in the Inland Empire.</p>
+  <p class="stage-note">Booking app concept · Add to your Home Screen</p>
+</aside>
+
+<div class="app" id="app">
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Donis Car's Detailing, home">
+      <span class="brand-mark">D</span>
+      <span class="brand-text"><b>Donis Car's</b><i>Detailing</i></span>
+    </a>
+    <a class="top-call" href="tel:+19092014253" aria-label="Call (909) 201-4253">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-1.8 1.3a11 11 0 0 0 6.4 6.4l1.3-1.8 4 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg>
+    </a>
+  </header>
+
+  <main id="main">
+    <!-- ============ HOME ============ -->
+    <section class="screen" id="home" data-screen="home" aria-labelledby="home-title">
+      <div class="hero">
+        <img class="hero-img" src="./img/hero-wash.webp" alt="Blue car covered in foam while being rinsed with a pressure washer" width="774" height="918" fetchpriority="high">
+        <div class="hero-fade"></div>
+      </div>
+      <div class="pad hero-copy">
+        <p class="eyebrow"><span class="dot"></span>Mobile detailing · Inland Empire, CA</p>
+        <h1 id="home-title">We come <em>to you.</em></h1>
+      </div>
+
+      <div class="pad">
+        <p class="lede">Professional mobile detailing at your home or workplace. Choose a package, see your estimate, and send your booking request by text.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#quote">Get a quote <span aria-hidden="true">→</span></a>
+          <a class="btn ghost" href="#prices">View prices</a>
+        </div>
+
+        <div class="values" role="list">
+          <div role="listitem"><span class="vi">01</span><p>Quality<br>service</p></div>
+          <div role="listitem"><span class="vi">02</span><p>Professional<br>results</p></div>
+          <div role="listitem"><span class="vi">03</span><p>Convenient<br>&amp; mobile</p></div>
+        </div>
+
+        <div class="sec-head">
+          <h2>Packages</h2>
+          <a class="textlink" href="#prices">All prices <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="pkg-mini">
+          <a href="#quote" data-pick="full"><span class="pm-name">Full detail</span><span class="pm-price">from <b>$80</b></span></a>
+          <a href="#quote" data-pick="exterior"><span class="pm-name">Exterior wash</span><span class="pm-price">from <b>$45</b></span></a>
+          <a href="#quote" data-pick="interior"><span class="pm-name">Interior detail</span><span class="pm-price">from <b>$50</b></span></a>
+        </div>
+        <p class="fine">Summer prices for normal cars. SUV and trucks priced separately.</p>
+
+        <div class="sec-head"><h2>Services</h2><a class="textlink" href="#prices">See all <span aria-hidden="true">→</span></a></div>
+        <ul class="svc-list two">
+          <li>Exterior cleaning</li><li>Engine cleaning</li>
+          <li>Rims / Tires</li><li>Car polish</li>
+          <li>Interior cleaning</li><li>Car wax</li>
+          <li>Shampoo seats &amp; carpets</li><li>Leather condition</li>
+        </ul>
+        <p class="fine">And more. Ask Donis about anything not listed.</p>
+
+        <div class="install" id="installCard">
+          <div class="install-icon"><img src="./icons/apple-touch-icon.png" alt="" width="44" height="44"></div>
+          <div>
+            <p class="install-title">Add this app to your Home Screen</p>
+            <p class="install-text" id="installText">On iPhone: tap the <b>Share</b> button <svg class="ishare" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg> in Safari, then <b>Add to Home Screen</b>.</p>
+          </div>
+          <button class="install-btn" id="installBtn" type="button" hidden>Install</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICES ============ -->
+    <section class="screen" id="prices" data-screen="prices" aria-labelledby="prices-title" hidden>
+      <div class="pad page-top">
+        <p class="eyebrow"><span class="dot"></span>Services &amp; prices</p>
+        <h1 class="page-title" id="prices-title">Summer <em>prices</em></h1>
+        <p class="lede">Clear starting prices for every package. Pick your vehicle to see the matching rate.</p>
+
+        <div class="seg" role="tablist" aria-label="Vehicle type for prices" id="priceSeg">
+          <button role="tab" aria-selected="true" data-veh="car" type="button">Car</button>
+          <button role="tab" aria-selected="false" data-veh="suv" type="button">SUV / Truck</button>
+        </div>
+
+        <div class="price-cards">
+          <article class="pcard featured">
+            <div class="pc-top"><span class="pc-no">01</span></div>
+            <h3>Full detail</h3>
+            
+            <div class="pc-bottom"><span class="pc-price" data-car="80" data-suv="90">$80</span><a class="pc-book" href="#quote" data-pick="full">Book <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="pcard">
+            <div class="pc-top"><span class="pc-no">02</span></div>
+            <h3>Exterior wash</h3>
+            
+            <div class="pc-bottom"><span class="pc-price" data-car="45" data-suv="50">$45</span><a class="pc-book" href="#quote" data-pick="exterior">Book <span aria-hidden="true">→</span></a></div>
+          </article>
+          <article class="pcard">
+            <div class="pc-top"><span class="pc-no">03</span></div>
+            <h3>Interior detail</h3>
+            
+            <div class="pc-bottom"><span class="pc-price" data-car="50" data-suv="55">$50</span><a class="pc-book" href="#quote" data-pick="interior">Book <span aria-hidden="true">→</span></a></div>
+          </article>
+        </div>
+
+        <p class="note"><span class="note-bar"></span>If really dirty the price will be more than normal.</p>
+
+        <div class="sec-head"><h2>Add-ons</h2><span class="fine-inline">Priced on request</span></div>
+        <ul class="svc-list addon-list">
+          <li>Wax spray <span>On request</span></li>
+          <li>Leather conditioner <span>On request</span></li>
+          <li>Shampoo seats / carpet <span>On request</span></li>
+          <li>Water drops stains removal <span>On request</span></li>
+          <li>Waxing / clay <span>On request</span></li>
+          <li>And more <span>On request</span></li>
+        </ul>
+
+        <div class="sec-head"><h2>All services</h2></div>
+        <ul class="svc-list two numbered">
+          <li>Exterior cleaning</li><li>Engine cleaning</li>
+          <li>Rims / Tires</li><li>Car polish</li>
+          <li>Interior cleaning</li><li>Car wax</li>
+          <li>Shampoo seats &amp; carpets</li><li>Leather condition</li>
+          <li>And more!</li>
+        </ul>
+
+        <a class="btn primary wide" href="#quote">Build my quote <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+
+    <!-- ============ QUOTE ============ -->
+    <section class="screen" id="quote" data-screen="quote" aria-labelledby="quote-title" hidden>
+      <div class="pad page-top">
+        <p class="eyebrow"><span class="dot"></span>Get a quote / book</p>
+        <h1 class="page-title" id="quote-title">Request your <em>detail</em></h1>
+        <p class="lede">Fill in the details and send them to Donis by text. Your booking is a request; Donis confirms the date, time and final price.</p>
+
+        <form id="quoteForm" novalidate>
+          <fieldset class="step">
+            <legend><span class="sn">01</span>Vehicle</legend>
+            <div class="choice two" id="vehChoice">
+              <label><input type="radio" name="vehicle" value="car"><span class="ch"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M4 16h40M7 16l3-7c1-2 2-3 5-3h16c3 0 5 1 7 3l4 4c2 0 3 1 3 3H4z"/><circle cx="13" cy="17" r="3"/><circle cx="35" cy="17" r="3"/></svg>Car</span></label>
+              <label><input type="radio" name="vehicle" value="suv"><span class="ch"><svg viewBox="0 0 48 24" aria-hidden="true"><path d="M4 16h40M6 16V8c0-1 1-2 2-2h27l6 6c2 0 3 1 3 4H6z"/><circle cx="13" cy="17" r="3"/><circle cx="35" cy="17" r="3"/></svg>SUV / Truck</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend><span class="sn">02</span>Package</legend>
+            <div class="choice stack" id="pkgChoice">
+              <label><input type="radio" name="package" value="full"><span class="ch row"><span><b>Full detail</b></span><em data-p="full"></em></span></label>
+              <label><input type="radio" name="package" value="exterior"><span class="ch row"><span><b>Exterior wash</b></span><em data-p="exterior"></em></span></label>
+              <label><input type="radio" name="package" value="interior"><span class="ch row"><span><b>Interior detail</b></span><em data-p="interior"></em></span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend><span class="sn">03</span>Add-ons <small class="opt">optional · priced on request</small></legend>
+            <div class="checks" id="addonChoice">
+              <label><input type="checkbox" name="addon" value="Wax spray"><span>Wax spray</span></label>
+              <label><input type="checkbox" name="addon" value="Leather conditioner"><span>Leather conditioner</span></label>
+              <label><input type="checkbox" name="addon" value="Shampoo seats / carpet"><span>Shampoo seats / carpet</span></label>
+              <label><input type="checkbox" name="addon" value="Water drops stains removal"><span>Water drops stains removal</span></label>
+              <label><input type="checkbox" name="addon" value="Waxing / clay"><span>Waxing / clay</span></label>
+              <label><input type="checkbox" name="addon" value="Other (see notes)"><span>Other (see notes)</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend><span class="sn">04</span>Preferred date &amp; time</legend>
+            <div class="fields two-col">
+              <label class="field"><span>Preferred date</span><input type="date" id="date" name="date"></label>
+              <label class="field"><span>Time window</span>
+                <select id="time" name="time">
+                  <option value="">Choose…</option>
+                  <option>Morning</option>
+                  <option>Midday</option>
+                  <option>Afternoon</option>
+                  <option>Evening</option>
+                </select>
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="step">
+            <legend><span class="sn">05</span>Where &amp; who</legend>
+            <div class="fields">
+              <label class="field"><span>Address or area <b class="req">*</b></span><input type="text" id="address" name="address" autocomplete="street-address" placeholder="Street address, city" required></label>
+              <label class="field"><span>Your name <b class="req">*</b></span><input type="text" id="name" name="name" autocomplete="name" placeholder="First and last name" required></label>
+              <label class="field"><span>Notes <small>optional</small></span><textarea id="notes" name="notes" rows="3" placeholder="Vehicle model, condition, access to water or power…"></textarea></label>
+            </div>
+          </fieldset>
+
+          <div class="estimate" id="estimate" aria-live="polite">
+            <p class="est-label">Live estimate</p>
+            <div class="est-row"><span id="estName">Choose a vehicle and package</span><strong id="estPrice">—</strong></div>
+            <div class="est-row sub" id="estAddonsRow" hidden><span>Add-ons</span><span>Quoted on request</span></div>
+            <p class="est-note">If really dirty the price will be more than normal.</p>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" hidden></p>
+
+          <button class="btn primary wide" type="submit" id="sendBtn">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>
+            Send request by text
+          </button>
+          <p class="fine center">Opens your Messages app with the request filled in. Nothing is sent until you tap send. Donis confirms your booking.</p>
+
+          <div class="alt-contact">
+            <a class="btn ghost" href="tel:+19092014253"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-1.8 1.3a11 11 0 0 0 6.4 6.4l1.3-1.8 4 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg>Call</a>
+            <a class="btn ghost" href="https://ig.me/m/donis_mobile.detail" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg>Instagram DM</a>
+          </div>
+
+          <details class="preview" id="previewBox">
+            <summary>Preview the message</summary>
+            <pre id="previewText"></pre>
+            <button class="textlink" type="button" id="copyBtn">Copy message</button>
+          </details>
+        </form>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="screen" id="contact" data-screen="contact" aria-labelledby="contact-title" hidden>
+      <div class="pad page-top">
+        <p class="eyebrow"><span class="dot"></span>About &amp; contact</p>
+        <h1 class="page-title" id="contact-title">Let’s get your car <em>looking new.</em></h1>
+        <p class="lede">Donis Car's Detailing is a mobile service. We come to you in the Inland Empire.</p>
+
+        <div class="contact-list">
+          <a class="crow" href="tel:+19092014253">
+            <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5h2.6l1.4 4-1.8 1.3a11 11 0 0 0 6.4 6.4l1.3-1.8 4 1.4v2.6a2 2 0 0 1-2.1 2A16.5 16.5 0 0 1 4.6 5.6a2 2 0 0 1 2-2.1z"/></svg></span>
+            <span class="ct"><small>Call</small><b>(909) 201-4253</b></span><span class="ca" aria-hidden="true">↗</span>
+          </a>
+          <a class="crow" href="sms:+19092014253">
+            <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg></span>
+            <span class="ct"><small>Text</small><b>(909) 201-4253</b></span><span class="ca" aria-hidden="true">↗</span>
+          </a>
+          <a class="crow" href="https://www.instagram.com/donis_mobile.detail/" target="_blank" rel="noopener">
+            <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6"/></svg></span>
+            <span class="ct"><small>Instagram</small><b>@donis_mobile.detail</b></span><span class="ca" aria-hidden="true">↗</span>
+          </a>
+          <a class="crow" href="https://www.tiktok.com/@donis_cardetailing" target="_blank" rel="noopener">
+            <span class="ci"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4v9.5a3.5 3.5 0 1 1-3.5-3.5M14 4c.4 2.6 2 4.2 4.5 4.5"/></svg></span>
+            <span class="ct"><small>TikTok</small><b>@donis_cardetailing</b></span><span class="ca" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <a class="btn primary wide" href="#quote">Request a booking <span aria-hidden="true">→</span></a>
+
+        <div class="sec-head"><h2>Why Donis</h2></div>
+        <div class="values" role="list">
+          <div role="listitem"><span class="vi">01</span><p>Quality<br>service</p></div>
+          <div role="listitem"><span class="vi">02</span><p>Professional<br>results</p></div>
+          <div role="listitem"><span class="vi">03</span><p>Convenient<br>&amp; mobile</p></div>
+        </div>
+
+        <div class="install" id="installCard2">
+          <div class="install-icon"><img src="./icons/apple-touch-icon.png" alt="" width="44" height="44"></div>
+          <div>
+            <p class="install-title">Keep it on your Home Screen</p>
+            <p class="install-text">On iPhone: tap the <b>Share</b> button <svg class="ishare" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg> in Safari, then <b>Add to Home Screen</b>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="disc">
+      <p><b>Sample concept by Connect Modo AI, not affiliated with or endorsed by Donis Car's Detailing.</b></p>
+      <p>Services, prices and contact details are taken from the business flyers and may change. Booking requests are confirmed by Donis.</p>
+    </footer>
+  </main>
+
+  <nav class="tabbar" aria-label="App sections">
+    <a href="#home" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Home</span></a>
+    <a href="#prices" data-tab="prices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 9h8M8 13h8M8 17h5"/></svg><span>Prices</span></a>
+    <a href="#quote" data-tab="quote" class="tab-main"><span class="tab-main-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span><span>Quote</span></a>
+    <a href="#contact" data-tab="contact"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.5"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6"/></svg><span>Contact</span></a>
+  </nav>
+</div>
+
+<script src="./app.js"></script>
+</body>
+</html>

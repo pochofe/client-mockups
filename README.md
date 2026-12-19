@@ -10,6 +10,7 @@ Static, zero-build concept sites (HTML5 + CSS3 + vanilla JS). Deployed with GitH
 - **[El Ojo De Agua Taqueria (Rialto, CA)](https://pochofe.github.io/client-mockups/el-ojo-de-agua/)** — `el-ojo-de-agua/` (Style 3 · Kinetic Bold)
 - **[Jalisco Auto Repair (Rialto, CA)](https://pochofe.github.io/client-mockups/jalisco-auto-repair/)** — `jalisco-auto-repair/` (Style 4 · Precision Trust)
 - **[Rialto Auto & Muffler (Rialto, CA)](https://pochofe.github.io/client-mockups/rialto-auto-muffler/)** — `rialto-auto-muffler/` (Style 3 · Kinetic Bold)
+- **[Donis Car's Detailing (Inland Empire, CA)](https://pochofe.github.io/client-mockups/donis-detailing/)** — `donis-detailing/` (Booking & quote web app · installable PWA, refined black & electric blue)
 - **[$199 + $59/mo Launch Offer Sheet](https://pochofe.github.io/client-mockups/offer/)** — `offer/`
 
 ---
