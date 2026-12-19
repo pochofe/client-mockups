@@ -193,17 +193,20 @@
 
           <fieldset class="step">
             <legend><span class="sn">04</span>Preferred date &amp; time</legend>
-            <div class="fields two-col">
-              <label class="field"><span>Preferred date</span><input type="date" id="date" name="date"></label>
-              <label class="field"><span>Time window</span>
-                <select id="time" name="time">
-                  <option value="">Choose…</option>
-                  <option>Morning</option>
-                  <option>Midday</option>
-                  <option>Afternoon</option>
-                  <option>Evening</option>
-                </select>
-              </label>
+            <div class="cal" id="cal">
+              <div class="cal-top">
+                <span class="cal-range" id="calRange"></span>
+                <span class="cal-sample">Sample availability</span>
+              </div>
+              <div class="cal-dow" aria-hidden="true"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
+              <div class="cal-grid" id="calGrid" role="group" aria-label="Choose a day"></div>
+              <div class="slots-wrap">
+                <p class="slots-title" id="slotsTitle">Tap a day to see time slots</p>
+                <div class="slots" id="slots" role="group" aria-label="Available time slots"></div>
+              </div>
+              <p class="cal-picked" id="calPicked" aria-live="polite">No time selected yet <small>optional</small></p>
+              <p class="fine cal-note">Sample availability, hours to be set by Donis. Donis confirms every booking.</p>
+              <input type="hidden" id="date" name="date"><input type="hidden" id="time" name="time">
             </div>
           </fieldset>
 
@@ -280,6 +283,10 @@
           <div role="listitem"><span class="vi">03</span><p>Convenient<br>&amp; mobile</p></div>
         </div>
 
+        <div class="owner-link">
+          <a href="#dashboard"><span>Owner demo · Donis Dashboard</span><span aria-hidden="true">→</span></a>
+        </div>
+
         <div class="install" id="installCard2">
           <div class="install-icon"><img src="./icons/apple-touch-icon.png" alt="" width="44" height="44"></div>
           <div>
@@ -287,6 +294,37 @@
             <p class="install-text">On iPhone: tap the <b>Share</b> button <svg class="ishare" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M8 7l4-4 4 4M6 11H5v10h14V11h-1"/></svg> in Safari, then <b>Add to Home Screen</b>.</p>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ============ OWNER DASHBOARD (demo) ============ -->
+    <section class="screen dash" id="dashboard" data-screen="dashboard" aria-labelledby="dash-title" hidden>
+      <div class="demo-banner" role="status"><span class="db-dot"></span>Demo data · fictional sample clients for this pitch</div>
+      <div class="pad page-top">
+        <p class="eyebrow"><span class="dot"></span>Owner view</p>
+        <h1 class="page-title" id="dash-title">Donis <em>Dashboard</em></h1>
+        <p class="lede" id="dashDate"></p>
+
+        <div class="stats" id="dashStats"></div>
+
+        <div class="sec-head"><h2>Agenda</h2><span class="fine-inline">Next 14 days</span></div>
+        <div class="agenda-strip" id="agendaStrip" role="group" aria-label="Agenda days"></div>
+        <div class="appt-list" id="agendaList"></div>
+
+        <div class="sec-head"><h2>Today</h2><span class="fine-inline" id="todayCount"></span></div>
+        <div class="appt-list" id="todayList"></div>
+
+        <div class="sec-head"><h2>Upcoming</h2><span class="fine-inline" id="upCount"></span></div>
+        <div class="appt-list" id="upList"></div>
+
+        <div class="sec-head" id="clientsHead"><h2>Clients</h2><span class="fine-inline" id="clientCount"></span></div>
+        <div class="client-list" id="clientList"></div>
+
+        <div class="dash-actions">
+          <button class="btn ghost" type="button" id="resetDemo">Reset demo</button>
+          <a class="btn ghost" href="#contact">Back to app</a>
+        </div>
+        <p class="fine">Sample data generated from today’s date. Prices follow the flyer’s summer price table. Requests sent from the quote form in this browser appear here as Pending.</p>
       </div>
     </section>
 

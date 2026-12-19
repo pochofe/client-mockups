@@ -1,4 +1,4 @@
-const CACHE = 'donis-concept-v1';
+const CACHE = 'donis-concept-v2';
 const ASSETS = [
   './', './index.html', './style.css', './app.js', './manifest.json',
   './img/hero-wash.webp', './img/logo.webp',
