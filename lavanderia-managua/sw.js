@@ -1,4 +1,4 @@
-const CACHE = 'lavanderia-managua-v1';
+const CACHE = 'lavanderia-managua-v3';
 const ASSETS = [
   './', './index.html', './style.css', './app.js', './config.js', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png', './icons/favicon-32.png'
