@@ -49,6 +49,11 @@
 
   /* scroll-driven blade cut */
   var cut = $("#cut"), pct = $("#cutPct"), passes = $$(".passes li");
+  // seam fades away as the frame finishes opening, so it never strikes through the revealed text
+  function seamFade(p) {
+    var f = Math.min(1, Math.max(0, (0.86 - p) / 0.30));
+    return f * f * (3 - 2 * f);
+  }
   function onCut() {
     if (!cut || reduce) return;
     var r = cut.getBoundingClientRect();
@@ -58,7 +63,7 @@
     var t = Math.min(1, Math.max(0, (raw - 0.12) / 0.66));
     var p = t < 0.5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
     cut.style.setProperty("--p", p.toFixed(4));
-    cut.style.setProperty("--bladeo", (raw > 0.02 && raw < 0.98 ? Math.min(1, p * 4 + 0.2) * (1 - Math.max(0, p - 0.92) / 0.08 * 0.6) : 0).toFixed(3));
+    cut.style.setProperty("--bladeo", (raw > 0.02 ? Math.min(1, p * 4 + 0.2) * seamFade(p) : 0).toFixed(3));
     if (pct) pct.textContent = String(Math.round(p * 100)).padStart(2, "0");
     passes.forEach(function (li, i) { li.classList.toggle("on", p >= (i + 0.5) / passes.length); });
   }
