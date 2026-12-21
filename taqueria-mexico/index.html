@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add("js")</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Taqueria Mexico — Mexican Food &amp; Takeout in Fontana, CA</title>
+<meta name="description" content="Taqueria Mexico, 8127 Mulberry Ave, Ste 103, Fontana, CA 92335. Call (909) 428-8226 to order for pickup.">
+<meta name="theme-color" content="#F4ECDD">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='16' fill='%23E2401A'/%3E%3Ctext x='16' y='22' font-family='Arial,sans-serif' font-weight='700' font-size='14' fill='%23F4ECDD' text-anchor='middle'%3ETM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;700;800;900&family=Figtree:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body data-page="home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="./" aria-label="Taqueria Mexico, home">
+    <span class="brand-mark" aria-hidden="true">TM</span>
+    <span class="brand-name">Taqueria<br>Mexico</span>
+  </a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="./" aria-current="page">Home</a>
+    <a href="./menu.html">Menu</a>
+    <a href="./pickup.html">Pickup List</a>
+    <a href="./visit.html">Visit</a>
+  </nav>
+  <div class="nav-right">
+    <span class="status mono" data-status><i></i><span>Hours listed</span></span>
+    <a class="btn chile sm nav-call" href="tel:+19094288226">Call to order</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu-overlay" id="menu" aria-hidden="true">
+  <nav class="menu-list" aria-label="Menu">
+    <a href="./"><span class="mono">01</span>Home</a>
+    <a href="./menu.html"><span class="mono">02</span>Menu</a>
+    <a href="./pickup.html"><span class="mono">03</span>Pickup List</a>
+    <a href="./visit.html"><span class="mono">04</span>Visit</a>
+  </nav>
+  <div class="menu-foot">
+    <a class="btn cream lg" href="tel:+19094288226">Call (909) 428-8226</a>
+    <p class="mono">8127 Mulberry Ave, Ste 103<br>Fontana, CA 92335</p>
+  </div>
+</div>
+
+<main id="main">
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="kicker mono rv"><span>Fontana, CA</span><span>8127 Mulberry Ave</span></p>
+      <h1 class="display hero-title" aria-label="Call it in. Pick it up.">
+        <span class="ln"><span>Call it</span></span>
+        <span class="ln"><span>in<i class="dot">.</i></span></span>
+        <span class="ln"><span class="pick"><span class="w">Pick it</span> <em>up.</em></span></span>
+      </h1>
+      <div class="hero-sub rv">
+        <p>Street tacos, mulitas and quesadillas on Mulberry Ave. Build your pickup list on your phone, then call the counter directly to order.</p>
+        <div class="hero-cta">
+          <a class="btn chile lg" href="tel:+19094288226">Call (909) 428-8226</a>
+          <a class="btn line lg" href="./menu.html">See the menu</a>
+        </div>
+      </div>
+    </div>
+    <figure class="hero-media rv">
+      <img src="./img/hero-tacos.jpg" alt="Beef tacos topped with chopped onion and cilantro (stock photo)" width="1400" height="909" fetchpriority="high">
+      <figcaption class="mono">Stock photo</figcaption>
+      <span class="stamp" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ">ORDER DIRECT &#183; CALL AHEAD &#183; PICK UP &#183; </textPath></text></svg><b>TM</b></span>
+    </figure>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track display">
+      <span>Tacos</span><i></i><span>Mulitas</span><i></i><span>Quesadillas</span><i></i><span>Burritos</span><i></i><span>Aguas frescas</span><i></i><span>Takeout</span><i></i>
+      <span>Tacos</span><i></i><span>Mulitas</span><i></i><span>Quesadillas</span><i></i><span>Burritos</span><i></i><span>Aguas frescas</span><i></i><span>Takeout</span><i></i>
+    </div>
+  </div>
+
+  <section class="proof" aria-label="At a glance">
+    <div class="proof-item rv"><b class="display">187</b><span class="mono">Yelp reviews</span></div>
+    <div class="proof-item rv"><b class="display">Ste 103</b><span class="mono">Mulberry Ave, Fontana</span></div>
+    <div class="proof-item rv"><b class="display">Takeout</b><span class="mono">Dine-in &amp; pickup</span></div>
+    <div class="proof-item rv"><b class="display" data-today-hours>10&ndash;10</b><span class="mono">Today&rsquo;s hours</span></div>
+  </section>
+
+  <!-- Signature: the tortilla. Scroll turns it over to reveal the call-ahead list. -->
+  <section class="flip" id="flip" aria-labelledby="flipTitle">
+    <div class="flip-stage">
+      <div class="flip-head">
+        <p class="mono kicker-s">Order direct</p>
+        <h2 class="display" id="flipTitle">Your order,<br>on one ticket.</h2>
+      </div>
+      <div class="tortilla" id="tortilla">
+        <div class="t-face t-front">
+          <img src="./img/tacos-basket.jpg" alt="Three tacos in a basket with toppings (stock photo)" loading="lazy" width="1100" height="825">
+        </div>
+        <div class="t-face t-back">
+          <div class="ticket" aria-hidden="true">
+            <div class="ticket-top mono"><span>Pickup list</span><span>Sample</span></div>
+            <p class="ticket-brand display">Taqueria Mexico</p>
+            <ul class="ticket-lines mono">
+              <li><span>2 &times; Asada tacos</span><i></i><span>Sample</span></li>
+              <li><span>1 &times; Quesadilla</span><i></i><span>Sample</span></li>
+              <li><span>1 &times; Horchata</span><i></i><span>Sample</span></li>
+            </ul>
+            <div class="ticket-total mono"><span>Sample total</span><span>Sample</span></div>
+            <span class="ticket-call display">Call to order</span>
+          </div>
+        </div>
+      </div>
+      <ol class="flip-steps mono">
+        <li data-step="0"><b>01</b><span>Tap items on the menu to build your list.</span></li>
+        <li data-step="1"><b>02</b><span>Call the counter and read your list.</span></li>
+        <li data-step="2"><b>03</b><span>Pick it up on Mulberry Ave.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="cats">
+    <div class="sec-head rv">
+      <p class="mono kicker-s">The menu</p>
+      <h2 class="display">Pick a<br>category.</h2>
+      <a class="mono link" href="./menu.html">Full sample menu &#8594;</a>
+    </div>
+    <div class="cat-grid">
+      <a class="cat rv" href="./menu.html#tacos"><img src="./img/tacos-lime.jpg" alt="Tacos with lime on a wooden plate (stock photo)" loading="lazy"><span class="cat-n mono">01</span><span class="cat-name display">Tacos</span></a>
+      <a class="cat rv" href="./menu.html#burritos"><img src="./img/burrito.jpg" alt="Burrito cut in half on a plate (stock photo)" loading="lazy"><span class="cat-n mono">02</span><span class="cat-name display">Burritos</span></a>
+      <a class="cat rv" href="./menu.html#quesadillas"><img src="./img/quesadilla.jpg" alt="Quesadilla cut in pieces with salsa cups (stock photo)" loading="lazy"><span class="cat-n mono">03</span><span class="cat-name display">Quesadillas</span></a>
+      <a class="cat rv" href="./menu.html#drinks"><img src="./img/drinks.jpg" alt="Pitchers and glasses of colorful drinks (stock photo)" loading="lazy"><span class="cat-n mono">04</span><span class="cat-name display">Drinks</span></a>
+    </div>
+    <p class="sample-note mono rv">Sample categories &mdash; the menu is set by the restaurant.</p>
+  </section>
+
+  <section class="direct">
+    <div class="direct-copy rv">
+      <p class="mono kicker-s">Why call direct</p>
+      <h2 class="display">Straight to<br>the counter.</h2>
+      <p>Third-party delivery apps sit between a restaurant and its regulars. A fast mobile menu with a tap-to-call button lets customers order straight from Taqueria Mexico for pickup.</p>
+    </div>
+    <div class="direct-cards">
+      <div class="dcard rv"><span class="mono">01</span><h3>One tap to call</h3><p>Every screen keeps the phone number one thumb away.</p></div>
+      <div class="dcard rv"><span class="mono">02</span><h3>A list ready to read</h3><p>The pickup list turns taps into a clear order to read over the phone.</p></div>
+      <div class="dcard rv"><span class="mono">03</span><h3>Built for the phone</h3><p>Big type, compact rows, quick category jumps.</p></div>
+    </div>
+  </section>
+
+  <section class="strip" aria-label="Food photos">
+    <div class="strip-track" data-hscroll>
+      <figure><img src="./img/asada-spread.jpg" alt="Carne asada with salsas and tortillas (stock photo)" loading="lazy"><figcaption class="mono">Stock photo</figcaption></figure>
+      <figure><img src="./img/tacos-dark.jpg" alt="Tacos with dipping sauce on a dark table (stock photo)" loading="lazy"><figcaption class="mono">Stock photo</figcaption></figure>
+      <figure><img src="./img/griddle.jpg" alt="Hands cooking flatbread on a griddle (stock photo)" loading="lazy"><figcaption class="mono">Stock photo</figcaption></figure>
+      <figure><img src="./img/salsas.jpg" alt="Cups of salsas on a wooden tray (stock photo)" loading="lazy"><figcaption class="mono">Stock photo</figcaption></figure>
+      <figure><img src="./img/pitcher.jpg" alt="A pitcher and glass of drink (stock photo)" loading="lazy"><figcaption class="mono">Stock photo</figcaption></figure>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="foot-top">
+    <p class="foot-big">Call it in.<br><span>Pick it up.</span></p>
+    <div class="foot-cta">
+      <a class="btn cream lg" href="tel:+19094288226">Call (909) 428-8226</a>
+      <a class="btn line-cream lg" href="https://www.google.com/maps/search/?api=1&amp;query=Taqueria+Mexico+8127+Mulberry+Ave+Fontana+CA+92335" target="_blank" rel="noopener">Get directions &#8599;</a>
+    </div>
+  </div>
+  <div class="foot-grid mono">
+    <div><span class="lbl">Address</span><p>8127 Mulberry Ave, Ste 103<br>Fontana, CA 92335</p></div>
+    <div><span class="lbl">Hours <em>(MapQuest listing)</em></span><p>Mon&ndash;Thu 10 AM &ndash; 10 PM<br>Fri&ndash;Sun 8 AM &ndash; 10 PM</p></div>
+    <div><span class="lbl">Pages</span><p><a href="./">Home</a> &middot; <a href="./menu.html">Menu</a><br><a href="./pickup.html">Pickup List</a> &middot; <a href="./visit.html">Visit</a></p></div>
+    <div><span class="lbl">Phone</span><p><a href="tel:+19094288226">(909) 428-8226</a></p></div>
+  </div>
+  <p class="photo-note mono">Photography: free-license stock images from Unsplash. They do not show Taqueria Mexico or its food.</p>
+  <p class="disclaimer mono">Sample concept by Connect Modo AI &mdash; not affiliated with Taqueria Mexico.</p>
+</footer>
+
+<nav class="dock" aria-label="Quick actions">
+  <a href="./pickup.html" class="dock-list"><span>Pickup list</span><b data-count>0</b></a>
+  <a href="tel:+19094288226" class="dock-call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call to order</a>
+</nav>
+<div class="toast mono" id="toast" role="status" aria-live="polite"></div>
+<script src="./app.js" defer></script>
+</body>
+</html>
