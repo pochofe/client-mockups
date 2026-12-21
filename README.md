@@ -14,6 +14,7 @@ Static, zero-build concept sites (HTML5 + CSS3 + vanilla JS). Deployed with GitH
 - **[Lavandería La Prueba — Managua](https://pochofe.github.io/client-mockups/lavanderia-managua/)** — `lavanderia-managua/` (Operations app · installable PWA, Spanish, córdobas, linen & deep teal)
 - **[Golden Shears Barbershop (Fontana, CA)](https://pochofe.github.io/client-mockups/golden-shears-barbershop/)** — `golden-shears-barbershop/` (Style 1 · Obsidian Luxury, 4 pages: scroll-driven blade reveal, cut lookbook, sample chair board & service builder)
 - **[Taqueria Mexico (Fontana, CA)](https://pochofe.github.io/client-mockups/taqueria-mexico/)** — `taqueria-mexico/` (Style 3 · Kinetic Bold, 4 pages: scroll-driven tortilla flip ticket, sample tap-to-build menu, pickup list receipt, visit & hours)
+- **[JL Auto Body & Repair (Fontana, CA)](https://pochofe.github.io/client-mockups/jl-auto-body/)** — `jl-auto-body/` (Style 4 · Precision Trust, 4 pages: tap-to-mark damage inspector, sample quote request ticket, before/after slider, work gallery)
 - **[Bolger Bro's Auto Repair (Fontana, CA)](https://pochofe.github.io/client-mockups/bolger-bros-auto-repair/)** — `bolger-bros-auto-repair/` (Style 4 · Precision Trust, warm-industrial heritage edition, 4 pages: since-1993 shop ledger, verified service list, interactive symptom guide, visit & hours)
 - **[$199 + $59/mo Launch Offer Sheet](https://pochofe.github.io/client-mockups/offer/)** — `offer/`
 
