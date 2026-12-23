@@ -1,0 +1,38 @@
+/* ===== El Coyote — Kinetic Bold, agave & marigold ===== */
+body.t-el-coyote{--bg:#F6EFE2;--ink:#1B1A14;--body:#47443A;--muted:#7B766A;--line:#DDD3C0;--surface:#FFFBF3;--accent:#1E3B2F;--accent-soft:#E3E9DF;--track:#DDD3C0;--fill:#1E3B2F;--on-accent:#fff;
+ --display:"Anton",sans-serif;--dw:400;--dl:.005em;--dt:uppercase;--radius:6px;--page:#0E1410;--cover-size:64px}
+body.t-el-coyote h2 em{font-style:normal;color:#B7790B}
+body.t-el-coyote .cover h1 .accent{color:#1E3B2F}
+body.t-el-coyote .kicker{color:#9A660A}
+.t-el-coyote .screen{--p-bg:#F6EFE2;--p-ink:#1B1A14;--p-line:#DDD3C0;--p-accent:#E8A317;--p-on-accent:#1B1A14;--p-muted:#7B766A;--p-display:"Anton",sans-serif;--p-dw:400;--p-dt:uppercase;--p-btn:4px;--p-field:#FFFBF3}
+.t-el-coyote .p-logo{font-size:16px;letter-spacing:.02em}
+.t-el-coyote .p-lbl{color:#9A660A}
+.t-el-coyote .p-dock .a{background:#1E3B2F;color:#F6EFE2}
+.co-hero{height:236px;margin:0 14px;border-radius:4px}
+.co-hero img{object-position:50% 50%}
+.co-tx{padding:12px 14px 0}
+.co-tx .p-h{font-size:40px;line-height:.88;margin-top:4px;color:#1E3B2F}
+.co-hh{margin-top:10px;display:flex;justify-content:space-between;align-items:center;background:#E8A317;color:#1B1A14;border-radius:4px;padding:7px 10px;font-size:9.5px}
+.co-hh b{text-transform:uppercase;letter-spacing:.04em}
+.co-pad{padding:6px 14px}
+.co-mt{font-family:"Anton",sans-serif;font-size:30px;color:#1E3B2F}
+.co-cards{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0 10px}
+.co-card{border-radius:4px;padding:9px;display:flex;flex-direction:column;gap:3px;min-height:84px}
+.co-card b{font-family:"Anton",sans-serif;font-size:15px;font-weight:400;text-transform:uppercase}
+.co-card span{font-size:9px;line-height:1.3}
+.co-card em{font-style:normal;font-size:8.5px;font-weight:700;margin-top:auto}
+.co-card.a{background:#1E3B2F;color:#F6EFE2}
+.co-card.a em{color:#E8A317}
+.co-card.b{background:#E8A317;color:#1B1A14}
+.co-mt2{display:flex;align-items:center;gap:6px;font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+.co-dishes{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.co-dishes .p-img{height:64px;border-radius:3px}
+.co-dishes span{display:block;margin-top:3px;font-size:8.5px;font-weight:700}
+.co-cat{margin-top:10px;display:flex;justify-content:space-between;padding:9px 10px;border:1.5px solid #1E3B2F;border-radius:4px;font-size:10px;font-weight:700;color:#1E3B2F}
+.co-visit .p-h{color:#1E3B2F;line-height:.9}
+.co-form{margin-top:10px;display:grid;gap:6px}
+.co-two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.co-send{background:#1E3B2F;color:#F6EFE2;border-radius:4px;margin-top:2px}
+.co-info{margin-top:14px;padding-top:10px;border-top:2px solid #1B1A14;display:flex;flex-direction:column;gap:3px;font-size:10px}
+.co-info b{font-size:11px}
+

@@ -1,0 +1,31 @@
+/* ===== Lee's Nails & Spa — Obsidian Luxury ===== */
+body.t-lees-nails-spa{--bg:#0E0D0C;--ink:#F3EBDD;--body:#C9BFAA;--muted:#8E8473;--line:#2C2823;--surface:#161412;--accent:#C9A86A;--accent-soft:#2A2419;--track:#2C2823;--fill:#C9A86A;--on-accent:#141210;
+ --display:"Cormorant Garamond",serif;--dw:500;--dl:-.005em;--radius:4px;--page:#060605;--cover-size:60px;--imgfilter:saturate(.8) contrast(1.03)}
+body.t-lees-nails-spa h2{font-size:38px}
+body.t-lees-nails-spa .offer{--offer-bg:#1A1714;box-shadow:inset 0 0 0 1px #2C2823}
+.t-lees-nails-spa .screen{--p-bg:#0E0D0C;--p-ink:#F3EBDD;--p-line:#2C2823;--p-accent:#C9A86A;--p-on-accent:#141210;--p-muted:#8E8473;--p-display:"Cormorant Garamond",serif;--p-dw:500;--p-btn:2px;--p-field:#141210}
+.t-lees-nails-spa .p-logo{font-size:16px;letter-spacing:.01em}
+.t-lees-nails-spa .p-logo i,.ln-home .p-h i,.ln-book .p-h i{font-style:italic;color:#C9A86A}
+.t-lees-nails-spa .p-logo small{letter-spacing:.26em}
+.ln-hero{height:262px;margin:4px 14px 0}
+.ln-hero img{object-position:50% 40%}
+.ln-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,13,12,0) 55%,rgba(14,13,12,.9))}
+.ln-tx{padding:12px 16px 0}
+.ln-tx .p-h{font-size:27px;line-height:1.02;margin-top:6px}
+.ln-row{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.ln-rate{font-size:10px;color:#C9A86A;letter-spacing:1px}
+.ln-pad{padding:8px 16px}
+.ln-sh{display:flex;justify-content:space-between;align-items:center}
+.ln-sh .p-h{font-size:26px}
+.ln-gal{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:54px 54px;gap:4px;margin:10px 0 6px}
+.ln-gal .p-img:first-child{grid-row:span 2}
+.ln-gal img{width:100%;height:100%;object-fit:cover}
+.ln-serv .p-row{padding:7px 0}
+.ln-serv .p-row b{font-family:"Cormorant Garamond",serif;font-size:13px;font-weight:500}
+.ln-form{margin-top:12px;display:grid;gap:7px}
+.ln-days,.ln-times{display:flex;gap:4px}
+.ln-days span,.ln-times span{flex:1;height:28px;display:grid;place-items:center;border:1px solid #2C2823;font-size:9px;color:#C9BFAA}
+.ln-days .on,.ln-times .on{background:#C9A86A;color:#141210;border-color:#C9A86A;font-weight:700}
+.ln-send{background:#C9A86A;color:#141210;border-radius:2px;letter-spacing:.06em;text-transform:uppercase;font-size:9px}
+.ln-info{margin-top:16px;padding-top:10px;border-top:1px solid #2C2823;font-size:9.5px;line-height:1.6;color:#C9BFAA}
+

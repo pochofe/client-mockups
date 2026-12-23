@@ -20,6 +20,17 @@ Static, zero-build concept sites (HTML5 + CSS3 + vanilla JS). Deployed with GitH
 - **[Website & Email Security Checkup — Connect Modo AI product](https://pochofe.github.io/client-mockups/security-checkup/)** — `security-checkup/` (Product pages, 4 pages: overview, what we check, sample report for a fictional business with animated score dial, expandable findings and printable layout, how it works & get started)
 - **[$199 + $59/mo Launch Offer Sheet](https://pochofe.github.io/client-mockups/offer/)** — `offer/`
 
+## Colton proposals
+
+Phone-ready sales proposals for Colton, CA prospects (vertical story-style, installable). Concept proposals by Connect Modo AI; not affiliated with the businesses shown.
+
+- **[Colton Proposals hub](https://pochofe.github.io/client-mockups/proposals/)** — `proposals/`
+- **[Garcia's Tire Shop proposal](https://pochofe.github.io/client-mockups/proposals/garcias-tire-shop/)** — `proposals/garcias-tire-shop/`
+- **[El Taquito Drive-In proposal](https://pochofe.github.io/client-mockups/proposals/el-taquito-drive-in/)** — `proposals/el-taquito-drive-in/`
+- **[Lee's Nails & Spa proposal](https://pochofe.github.io/client-mockups/proposals/lees-nails-spa/)** — `proposals/lees-nails-spa/`
+- **[El Coyote proposal](https://pochofe.github.io/client-mockups/proposals/el-coyote/)** — `proposals/el-coyote/`
+- **[Hong Chiropractic & Acupuncture proposal](https://pochofe.github.io/client-mockups/proposals/hong-chiropractic/)** — `proposals/hong-chiropractic/`
+
 ---
 
 Concept / spec work. Not affiliated with or endorsed by the businesses shown. Menu prices are platform references where published; service estimates are sample only.

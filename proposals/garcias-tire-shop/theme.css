@@ -1,0 +1,42 @@
+/* ===== Garcia's Tire Shop — Precision Trust ===== */
+body.t-garcias-tire-shop{--bg:#F5F6F8;--ink:#12203B;--body:#3E4A60;--muted:#6B7689;--line:#DDE1E8;--surface:#FFFFFF;--accent:#D9660C;--accent-soft:#FDEADB;--track:#DDE1E8;--fill:#12203B;--on-accent:#fff;
+ --display:"Manrope",sans-serif;--dw:800;--dl:-.03em;--radius:16px;--page:#0B1020;--cover-size:52px}
+body.t-garcias-tire-shop h2 em{font-style:normal;font-weight:800}
+/* Garcia preview */
+.t-garcias-tire-shop .screen{--p-bg:#FFFFFF;--p-ink:#12203B;--p-line:#E3E6EC;--p-accent:#E8721A;--p-on-accent:#fff;--p-muted:#6B7689;--p-display:"Manrope",sans-serif;--p-dw:800;--p-btn:8px;--p-field:#F7F8FA}
+.t-garcias-tire-shop .p-logo{font-size:12px;letter-spacing:-.01em}
+.g-pad{padding:10px 14px}
+.g-hero{height:190px}
+.g-hero img{filter:saturate(.85) contrast(1.05)}
+.g-hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,32,59,0) 30%,rgba(18,32,59,.82))}
+.g-hero-tx{position:absolute;left:14px;right:14px;bottom:12px;color:#fff;z-index:2}
+.g-hero-tx .p-lbl{color:#FFB26B}
+.g-hero-tx .p-h{font-size:26px;margin-top:5px;letter-spacing:-.03em}
+.g-rating{display:flex;align-items:center;gap:6px;font-size:10px;color:#6B7689;padding-bottom:9px;border-bottom:1px solid #E3E6EC}
+.g-rating b{color:#12203B;font-size:11px}
+.g-cta{display:flex;gap:6px;margin-top:10px}
+.g-ghost{display:inline-flex;align-items:center;padding:8px 11px;border-radius:8px;border:1px solid #DDE1E8;font-size:10px;font-weight:700}
+.g-serv{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+.g-serv div{border:1px solid #E3E6EC;border-radius:8px;padding:7px 8px;background:#F9FAFB}
+.g-serv b{display:block;font-size:10px}
+.g-serv span{font-size:8.5px;color:#6B7689}
+.g-chips{display:flex;gap:4px;margin:9px 0 4px}
+.g-chips .on{background:#12203B;color:#fff;border-color:#12203B}
+.g-q .p-row{padding:6px 0}
+.g-form{margin-top:10px;border:1px solid #E3E6EC;border-radius:10px;padding:9px;background:#F9FAFB}
+.g-size{display:flex;align-items:center;gap:4px;font-family:"JetBrains Mono",monospace;font-size:11px;font-weight:500}
+.g-size span{flex:1;height:28px;border:1px solid #D5DAE2;border-radius:7px;background:#fff;display:grid;place-items:center;color:#12203B}
+.g-size i{font-style:normal;color:#6B7689}
+.g-send,.ln-send,.co-send,.hc-send{margin-top:7px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:10px;font-weight:700;background:#E8721A;color:#fff}
+.g-map{position:relative;height:150px;background:#E8ECF1;overflow:hidden}
+.g-roads{position:absolute;inset:0;background:
+ linear-gradient(90deg,transparent 46%,#fff 46%,#fff 54%,transparent 54%),
+ linear-gradient(0deg,transparent 60%,#fff 60%,#fff 68%,transparent 68%),
+ linear-gradient(115deg,transparent 30%,#F4F6F8 30%,#F4F6F8 34%,transparent 34%)}
+.g-pin{position:absolute;left:50%;top:62%;width:16px;height:16px;margin:-16px 0 0 -8px;background:#E8721A;border-radius:50% 50% 50% 0;transform:rotate(-45deg);border:2px solid #fff;box-shadow:0 3px 8px rgba(0,0,0,.25)}
+.g-map .sample{position:absolute;right:8px;top:8px}
+.g-phone{margin-top:6px;font-size:12px;font-weight:700;color:#E8721A}
+.g-hours{margin-top:8px;border-top:1px solid #E3E6EC}
+.g-hours div{display:flex;justify-content:space-between;font-size:10px;padding:4.5px 0;border-bottom:1px solid #EEF0F4;color:#3E4A60}
+.g-hours b{color:#12203B}
+
