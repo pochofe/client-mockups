@@ -212,7 +212,7 @@ p{margin:0}
 
 /* ---------- OFFER ---------- */
 .offer{margin-top:22px;border-radius:22px;background:var(--offer-bg,#12203B);color:#fff;padding:22px 20px 20px;position:relative;overflow:hidden}
-.offer::after{content:"";position:absolute;right:-60px;top:-60px;width:180px;height:180px;border-radius:50%;border:1px solid rgba(245,130,31,.35)}
+.offer::after{content:"";position:absolute;right:-70px;bottom:-70px;width:160px;height:160px;border-radius:50%;border:1px solid rgba(245,130,31,.25);pointer-events:none}
 .offer .ol{font-family:"JetBrains Mono",monospace;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:#F5821F}
 .price{display:flex;align-items:baseline;gap:10px;margin-top:12px;flex-wrap:wrap}
 .price .big{font-family:var(--display);font-weight:var(--dw,700);font-size:58px;line-height:.9;letter-spacing:-.03em}
