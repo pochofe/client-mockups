@@ -18,7 +18,7 @@ Static, zero-build concept sites (HTML5 + CSS3 + vanilla JS). Deployed with GitH
 - **[Bolger Bro's Auto Repair (Fontana, CA)](https://pochofe.github.io/client-mockups/bolger-bros-auto-repair/)** — `bolger-bros-auto-repair/` (Style 4 · Precision Trust, warm-industrial heritage edition, 4 pages: since-1993 shop ledger, verified service list, interactive symptom guide, visit & hours)
 - **[Sergio's Mexican Restaurant (Fontana, CA)](https://pochofe.github.io/client-mockups/sergios-mexican-restaurant/)** — `sergios-mexican-restaurant/` (Style 2 · Sunlit Architectural, 4 pages: time-of-day hero with shifting light, sticky mobile menu with category tabs and search, full menu with current prices, visit & hours, call to order)
 - **[Website & Email Security Checkup — Connect Modo AI product](https://pochofe.github.io/client-mockups/security-checkup/)** — `security-checkup/` (Product pages, 4 pages: overview, what we check, sample report for a fictional business with animated score dial, expandable findings and printable layout, how it works & get started)
-- **[$199 + $59/mo Launch Offer Sheet](https://pochofe.github.io/client-mockups/offer/)** — `offer/`
+- **[New Year, New Website — $99 + $59/mo Launch Offer Sheet (through January 31, 2027)](https://pochofe.github.io/client-mockups/offer/)** — `offer/`
 
 ## Colton proposals
 

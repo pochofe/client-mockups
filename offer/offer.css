@@ -194,3 +194,7 @@ em{font-family:"Instrument Serif",serif;font-style:italic;font-weight:400;letter
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
   .js .rv{opacity:1;transform:none}
 }
+
+@media (min-width:1000px){
+  .hero h1{font-size:clamp(50px,5.3vw,78px)}
+}
